@@ -1,7 +1,6 @@
 {
   "atlas.button": "地图同步",
   "atlas.title": "同步服务器地图",
-  "atlas.tip": "下载服务器已生成的地形，不改动个人地图",
   "atlas.scope0": "选定区域",
   "atlas.scope1": "整个维度",
   "atlas.scope2": "全部维度",

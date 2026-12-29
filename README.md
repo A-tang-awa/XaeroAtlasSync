@@ -10,10 +10,12 @@
 
 ## 安装
 
-1. 选用对应 Minecraft 版本的 Fabric Loader 和 [Fabric API](https://modrinth.com/mod/fabric-api)。在 Releases 里找文件名以 `+mc游戏版本.jar` 结尾的文件。例如 26.3 选择 `XaeroAtlasSync-1.0.0+mc26.3.jar`。
+1. 选用对应 Minecraft 版本的 Fabric Loader 和 [Fabric API](https://modrinth.com/mod/fabric-api)。在 Releases 里找文件名以 `+mc游戏版本.jar` 结尾的文件。例如 26.3 选择 `XaeroAtlasSync-1.0.1+mc26.3.jar`。
 2. **服务器和客户端**的 `mods` 文件夹各放一份同版本的 Xaero Atlas Sync 和 Fabric API。在启动器中启用版本隔离时，放到对应实例的 `mods` 目录。
 3. 客户端安装 [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map)，它提供全屏地图和同步入口。想在 HUD 上也看到地形，再安装 [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap)，启用它与世界地图的联动。服务端无需安装这两个地图模组。
 4. 重启服务端和客户端。没有安装附属的玩家仍可加入，只是没有同步功能。
+
+**从 1.0.0 升级**　如果 26.3 服务器已经运行 1.0.0，只需关闭游戏，替换客户端 `mods` 中的旧 JAR，再启动游戏即可。服务端可继续运行，配置和已下载的地图都能保留。
 
 覆盖 23 个 Fabric 游戏版本，包含 1.20 至 1.20.6、1.21、1.21.1、1.21.3 至 1.21.11、26.1、26.1.1、26.1.2、26.2 和 26.3。1.21.2 缺少匹配的 Xaero Fabric 版本，未提供构建。每次只安装一个游戏版本的 JAR。
 
@@ -21,7 +23,9 @@
 
 ## 同步地图
 
-打开 Xaero 全屏地图（默认 `M`），点击左上角 **地图同步**。
+打开 Xaero 全屏地图（默认 `M`），点击左下角工具栏的 **白色循环双箭头**。通常在从下往上第 4 个位置，鼠标悬停时显示「地图同步」。如果该位置被其他附属占用，图标会向上寻找空位。
+
+![左下角的同步双箭头，悬停显示地图同步](docs/toolbar.png)
 
 - **选定区域**可以直接用当前视野，也可以输入两角的方块坐标 `X1 Z1 X2 Z2`。在大地图上按住右键拖动框选，关闭右键菜单后打开同步面板即可使用上次框选。选区按 256 × 256 方块网格向外取整，面板会显示最多涉及的图块数。
 - **整个维度**使用当前浏览的地图维度。**全部维度**覆盖服务器允许的所有维度，包括玩家当前没有打开的维度。
@@ -82,6 +86,6 @@ perPlayerKiBps=32
 .\gradlew.bat "-Pmc=1.20" build
 ```
 
-Linux 和 macOS 使用 `./gradlew -Pmc=26.3 build`。构建结果在 `build/<游戏版本>/libs/`，安装不带 `-sources` 的 JAR。`build` 包含 `verifyAtlas` 自动测试。可用 `python tools/build_all.py` 逐个构建全部版本并生成校验和。
+Linux 和 macOS 使用 `./gradlew -Pmc=26.3 build`。构建结果在 `build/<游戏版本>/libs/`，安装不带 `-sources` 的 JAR。`build` 包含 `verifyAtlas` 自动测试。可用 `python tools/build_all.py` 逐个构建全部版本，JAR 和校验和按发行版本保存在 `dist/<模组版本>/`。
 
 本项目是非官方 Fabric 附属，与 Xaero、Mojang 和 Microsoft 无隶属关系。

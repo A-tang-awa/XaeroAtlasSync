@@ -6,9 +6,6 @@ import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.components.Button;
-import net.minecraft.client.gui.components.Tooltip;
-import net.minecraft.network.chat.Component;
 import xaero.map.gui.GuiMap;
 
 public final class AtlasClient implements ClientModInitializer {
@@ -55,10 +52,9 @@ public final class AtlasClient implements ClientModInitializer {
     }
 
     public static void button(GuiMap map, java.util.function.Supplier<Scope> view, java.util.function.Supplier<Scope> selection) {
-        Button button = Button.builder(Component.translatable("atlas.button"), b -> {
+        MapSyncButton.add(map, b -> {
             if (transfer != null)
                 Minecraft.getInstance().gui.setScreen(new SyncScreen(map,transfer,view.get(),selection.get()));
-        }).bounds(4,34,56,18).tooltip(Tooltip.create(Component.translatable("atlas.tip"))).build();
-        map.addButton(button);
+        });
     }
 }

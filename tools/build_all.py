@@ -32,9 +32,12 @@ def verify_jar(path, mc):
             if entry.endswith(".class") and int.from_bytes(jar.read(entry)[6:8], "big") != expected_major:
                 raise ValueError(f"Wrong Java target: {entry}")
         for name in ["AtlasMod", "Transport", "client/AtlasClient", "client/SyncScreen",
-                     "server/Index", "mixin/WorldMapMixin", "mixin/MinimapMixin"]:
+                     "client/MapSyncButton", "server/Index", "mixin/WorldMapMixin", "mixin/MinimapMixin"]:
             jar.getinfo("dev/atang/atlas/" + name + ".class")
         jar.getinfo(meta["icon"])
+        sprite = jar.read("assets/xaero_atlas_sync/textures/gui/sync.png")
+        if sprite[:8] != b"\x89PNG\r\n\x1a\n" or sprite[16:24] != (256).to_bytes(4, "big") * 2:
+            raise ValueError(f"Invalid Xaero toolbar texture: {path.name}")
         lang = "assets/xaero_atlas_sync/lang/"
         if json.loads(jar.read(lang + "zh_cn.json")).keys() != json.loads(jar.read(lang + "en_us.json")).keys():
             raise ValueError(f"Language key mismatch: {path.name}")
@@ -49,8 +52,8 @@ def build_all():
         verify_jar(path, mc)
         jars.append(path)
         print(f"Verified {mc}", flush=True)
-    output = ROOT / "dist"
-    output.mkdir(exist_ok=True)
+    output = ROOT / "dist" / VERSION
+    output.mkdir(parents=True, exist_ok=True)
     sums = []
     for source in jars:
         dest = output / source.name

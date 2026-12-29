@@ -1,7 +1,6 @@
 {
   "atlas.button": "Sync map",
   "atlas.title": "Sync server terrain",
-  "atlas.tip": "Download generated terrain without replacing local maps",
   "atlas.scope0": "Area",
   "atlas.scope1": "Dimension",
   "atlas.scope2": "All dimensions",
