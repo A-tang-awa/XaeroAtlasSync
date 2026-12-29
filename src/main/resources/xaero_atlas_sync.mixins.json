@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "dev.atang.atlas.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["WorldMapMixin","MinimapMixin"],
+  "injectors": {"defaultRequire": 1}
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "xaero_atlas_sync",
+  "name": "Xaero Atlas Sync",
+  "version": "${version}",
+  "description": "Stream server-rendered terrain to Xaero's maps. Unofficial Fabric add-on.",
+  "authors": ["A-tang-awa"],
+  "environment": "*",
+  "icon": "assets/xaero_atlas_sync/icon.png",
+  "contact": {
+    "sources": "https://github.com/A-tang-awa/XaeroAtlasSync",
+    "issues": "https://github.com/A-tang-awa/XaeroAtlasSync/issues"
+  },
+  "entrypoints": {
+    "main": ["dev.atang.atlas.AtlasMod"],
+    "client": ["dev.atang.atlas.client.AtlasClient"]
+  },
+  "mixins": [{ "config": "xaero_atlas_sync.mixins.json", "environment": "client" }],
+  "depends": { "fabricloader": ">=0.15.0", "fabric-api": "*", "minecraft": "${minecraft}", "java": ">=${java}" },
+  "suggests": { "xaeroworldmap": "*", "xaerominimap": "*" }
+}

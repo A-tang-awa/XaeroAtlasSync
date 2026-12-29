@@ -1,0 +1,460 @@
+{
+  "1.20": {
+    "java": 17,
+    "api": "0.83.0+1.20",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.83.0+1.20.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/n2c5lxAo/fabric-api-0.83.0%2B1.20.jar",
+        "sha512": "b121ee00b13804d6850cdf506f9b216348a76ee8c1998492062d1b3d09f7ee921c89153449fd9d8ad907d1b8efb660a9cf4c540c20dc0ae892e0f567ac6541fe"
+      },
+      "xaerominimap": {
+        "file": "xaerominimap-fabric-1.20.1-26.6.0.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/PTqhBV8t/xaerominimap-fabric-1.20.1-26.6.0.jar",
+        "sha512": "8d8c3d69f13e62530b0046bf6620b72fb770c9ae63dff3b9f640481f379bae49bf0fc76f11f18a1cd088c2abc74bb7b09bdfbcfd18dffa3a6392c2aff160d4c3"
+      },
+      "xaeroworldmap": {
+        "file": "xaeroworldmap-fabric-1.20.1-1.47.0.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/rjV8OOdS/xaeroworldmap-fabric-1.20.1-1.47.0.jar",
+        "sha512": "f8ad494c46ef1e557bf6ab68fbcbc409e25f4973725e0c2c4b8376e1e32ae66c494b4506c0eb55e1a6ea4cbe5ee1b1390e83565ff2fe60c17048b7429027c0f6"
+      }
+    }
+  },
+  "1.20.1": {
+    "java": 17,
+    "api": "0.92.13+1.20.1",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.92.13+1.20.1.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/yrEIcolH/fabric-api-0.92.13%2B1.20.1.jar",
+        "sha512": "fbb0b2f252a5495a65a14f0a12ae850584b0504b0690aaf10442a22c518e1563456605b892889f334ac3b5c78d215c70ddb50483a463f59682689ad8997bf3ff"
+      },
+      "xaerominimap": {
+        "file": "xaerominimap-fabric-1.20.1-26.6.0.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/PTqhBV8t/xaerominimap-fabric-1.20.1-26.6.0.jar",
+        "sha512": "8d8c3d69f13e62530b0046bf6620b72fb770c9ae63dff3b9f640481f379bae49bf0fc76f11f18a1cd088c2abc74bb7b09bdfbcfd18dffa3a6392c2aff160d4c3"
+      },
+      "xaeroworldmap": {
+        "file": "xaeroworldmap-fabric-1.20.1-1.47.0.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/rjV8OOdS/xaeroworldmap-fabric-1.20.1-1.47.0.jar",
+        "sha512": "f8ad494c46ef1e557bf6ab68fbcbc409e25f4973725e0c2c4b8376e1e32ae66c494b4506c0eb55e1a6ea4cbe5ee1b1390e83565ff2fe60c17048b7429027c0f6"
+      }
+    }
+  },
+  "1.20.2": {
+    "java": 17,
+    "api": "0.91.6+1.20.2",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.91.6+1.20.2.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/8GVp7wDk/fabric-api-0.91.6%2B1.20.2.jar",
+        "sha512": "bfa5c6f949cb782ce84de24ad3ef324690fa4f84dea57e4d2f311e1b30b9ed1dac2c17aee25f7a26d0312d808f2ed6a8ab81c79d38dda9774c87c324305cec67"
+      },
+      "xaerominimap": {
+        "file": "Xaeros_Minimap_25.2.10_Fabric_1.20.2.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/Lf9U6tF1/Xaeros_Minimap_25.2.10_Fabric_1.20.2.jar",
+        "sha512": "e3ed6beff84d2ee198bd9246562bf4aa4e1b2908a2b120a98ef249fdca59bc5db7cd8e3544fbfe0de360a6c2e19ae1fae4c66e548525734130ecaccd92417aee"
+      },
+      "xaeroworldmap": {
+        "file": "XaerosWorldMap_1.39.12_Fabric_1.20.2.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/qus1H9JU/XaerosWorldMap_1.39.12_Fabric_1.20.2.jar",
+        "sha512": "4e8d92a4c27ed05373c8f9d86c3d17bf6284f657bacdf0c00ae8910bff63cdef302c94a378a6fed67779228d34a35c3665455693040dba112ab06c0431069af9"
+      }
+    }
+  },
+  "1.20.3": {
+    "java": 17,
+    "api": "0.91.1+1.20.3",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.91.1+1.20.3.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Yolngp3s/fabric-api-0.91.1%2B1.20.3.jar",
+        "sha512": "03acb0086fcd89ba1b4f5f069a38318536e0e5aefff9722b0068b0fd09563123bf6493a16f4e6cac2816fccbdfe1c4bdacfe29de5f15603c3b5a15bcc8ef5b6a"
+      },
+      "xaerominimap": {
+        "file": "Xaeros_Minimap_24.1.1_Fabric_1.20.4.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/a1aPoO3W/Xaeros_Minimap_24.1.1_Fabric_1.20.4.jar",
+        "sha512": "56812f07d60048ad2b37469202c0c37947634366ac7db5aec46cea8b7f2d942627039bc248a9e7dff0ba33f37df9e4c7598ed9155f58567c651110502113b911"
+      },
+      "xaeroworldmap": {
+        "file": "XaerosWorldMap_1.38.4_Fabric_1.20.4.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/ciwrnpWQ/XaerosWorldMap_1.38.4_Fabric_1.20.4.jar",
+        "sha512": "d26d86161c931f5804cb60af88e10e3807beb8e621ebf035914ec15cb740eadcb8845262d430ae0139d7870a8f969e851a73ed8ffee8b2dca1e01d891fee514c"
+      }
+    }
+  },
+  "1.20.4": {
+    "java": 17,
+    "api": "0.97.3+1.20.4",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.97.3+1.20.4.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/BPX6fK06/fabric-api-0.97.3%2B1.20.4.jar",
+        "sha512": "ea1e47672a1e0fef7fa3fd7f7b396b5a8fb2c46e6ce33dbc4cc2b8d320bc7b775a0de42a478302419c8063c47fbc18bb2ad7551772f54af8059132ac2cb4f108"
+      },
+      "xaerominimap": {
+        "file": "xaerominimap-fabric-1.20.4-26.6.0.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/QU2hvkUg/xaerominimap-fabric-1.20.4-26.6.0.jar",
+        "sha512": "dd9670cf1f8f7c3570dc2babf3713e6aa928ffcfad8eeac719222a1f6c7d03e021a2981d937a9153a465b721613bd224097374d024e843cdf6768e05512cb0b1"
+      },
+      "xaeroworldmap": {
+        "file": "xaeroworldmap-fabric-1.20.4-1.47.0.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/X7dcheoR/xaeroworldmap-fabric-1.20.4-1.47.0.jar",
+        "sha512": "67552da62ee2836832a3a61ac02d280a3e68237e8219822b94fdbb4ac85cc3f2e3501b0135511ca98c232feeb1219de19e978748ddad96c1cb7e319a9b186d1e"
+      }
+    }
+  },
+  "1.20.5": {
+    "java": 21,
+    "api": "0.97.8+1.20.5",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.97.8+1.20.5.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/GCdY4I8I/fabric-api-0.97.8%2B1.20.5.jar",
+        "sha512": "4b52fe9bd5bfd50df610f236b6d2fa08985ab5dee51261397c83413cf42cf4bde05190ba851f5100bae3c43a7e2da9e8d0e708477ad8e30d2f00eb1e2af59cb3"
+      },
+      "xaerominimap": {
+        "file": "Xaeros_Minimap_25.2.0_Fabric_1.20.6.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/1uyLHTGv/Xaeros_Minimap_25.2.0_Fabric_1.20.6.jar",
+        "sha512": "d79219f87e9d86aabce6637d70bf1182bf2de605f8a0d75675e45a7f3ed2d19af8ee76673f2424dd74366db093e030072530510d25ecd997e83fc54d7956da19"
+      },
+      "xaeroworldmap": {
+        "file": "XaerosWorldMap_1.39.4_Fabric_1.20.6.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/55yE58dQ/XaerosWorldMap_1.39.4_Fabric_1.20.6.jar",
+        "sha512": "477968ab89731ba057d683b75266c5e0b76fe610fd50f38017e646a1f1b047b9acdecc5180e931f29b998e4c49a784c95cb5ac74d55bc04413a652dd1c32e33c"
+      }
+    }
+  },
+  "1.20.6": {
+    "java": 21,
+    "api": "0.100.8+1.20.6",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.100.8+1.20.6.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/ocg4hG3t/fabric-api-0.100.8%2B1.20.6.jar",
+        "sha512": "414f19f903a093c39006e1919a81bea43c3b6728b88e358dc2611ab44b8087e25abc504c66926f245342fa2a245c07462ed62897f15d6c84006b7acf6214ca46"
+      },
+      "xaerominimap": {
+        "file": "Xaeros_Minimap_25.2.10_Fabric_1.20.6.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/OQrZzH2e/Xaeros_Minimap_25.2.10_Fabric_1.20.6.jar",
+        "sha512": "4648e6b0bbbe3b5a3f6aaf51bcf77364d090a56e30a89c12cd95e83bf85ad5f7d869ff4cff3e4c874d213b453c011bd998b33d12fbad13275bae33379b6848eb"
+      },
+      "xaeroworldmap": {
+        "file": "XaerosWorldMap_1.39.12_Fabric_1.20.6.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/EmIpPLsW/XaerosWorldMap_1.39.12_Fabric_1.20.6.jar",
+        "sha512": "e63bbf5308ccc004a9f846583ad7710eeb78e7cdb4e9080581deb89e0307407aa5b1c9ce813fb3401a53e66dce0f60e81658387352c6a2870ae02261259246fa"
+      }
+    }
+  },
+  "1.21": {
+    "java": 21,
+    "api": "0.102.0+1.21",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.102.0+1.21.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/oGwyXeEI/fabric-api-0.102.0%2B1.21.jar",
+        "sha512": "11732c4e36c3909360a24aa42a44da89048706cf10aaafa0404d7153cbc7395ff68a130f7b497828d6932740e004416b692650c3fbcc1f32babd7cb6eb9791d8"
+      },
+      "xaerominimap": {
+        "file": "Xaeros_Minimap_25.3.2_Fabric_1.21.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/T78xsQuu/Xaeros_Minimap_25.3.2_Fabric_1.21.jar",
+        "sha512": "04f412319b5fae0f4627da9a52d86a981f0f668d508575d6fe9c5882567f98f4cd632de0b447ba858be180a0000f343cb0c9107d4f187a3d525b02e2e671fc18"
+      },
+      "xaeroworldmap": {
+        "file": "XaerosWorldMap_1.40.2_Fabric_1.21.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/yz0BNgrU/XaerosWorldMap_1.40.2_Fabric_1.21.jar",
+        "sha512": "b9838f013103b9187de3928d7612988b311fe110ab57d57bc945d03ba8d8687c1746268eea088c0cebc9014d6c2c37954f8b045a7f07aafcf22689f8469f2e70"
+      }
+    }
+  },
+  "1.21.1": {
+    "java": 21,
+    "api": "0.116.19+1.21.1",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.116.19+1.21.1.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+        "sha512": "f63299c1af20f56938b34cfdd800dceb867906cd02c4c9ff05181c5f2bf4b4511febe4e0ff47541ed22684db560974b4de93952c11cc5ea77165a7c614f26b82"
+      },
+      "xaerominimap": {
+        "file": "xaerominimap-fabric-1.21.1-26.6.0.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/W4dcLcUs/xaerominimap-fabric-1.21.1-26.6.0.jar",
+        "sha512": "bad6dfbdfa4fa83c10155380e44e7c7a181c86144cbb377548a3df94e1fdadb88a27dbf18dca89bf8748a49a1c485a03b458e1f74a7881029763297106ed26b7"
+      },
+      "xaeroworldmap": {
+        "file": "xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/XIR7GzC3/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+        "sha512": "7bdf96a45ab729ad5b8c56b1de421ab8c94006a65e62f21e45a4733a38a7a1655b8be03ef3bdfcdc52401c66894b9f4f80fc28b41d47a787a9fa45094629f5c7"
+      }
+    }
+  },
+  "1.21.3": {
+    "java": 21,
+    "api": "0.114.1+1.21.3",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.114.1+1.21.3.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/wLq4rGsB/fabric-api-0.114.1%2B1.21.3.jar",
+        "sha512": "962e64e8418b074ce68809cd38835e99fea3da8dc1b2979a69f10fee047cd3404b2157a8106fa650795d17e0eebfa41a0d21af7ea5a4b9ee3992c57bc3c5d113"
+      },
+      "xaerominimap": {
+        "file": "xaerominimap-fabric-1.21.3-25.3.5.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/m4DX1JCQ/xaerominimap-fabric-1.21.3-25.3.5.jar",
+        "sha512": "72e275e691e2ad668ffb94dfd1b55990cfc784e3f3377dc9b16d73a6e9bc44f5b79f817ab7c8c1e4dc802ef617ba136663ad50100ae9975f8cf8c375d7cf9ade"
+      },
+      "xaeroworldmap": {
+        "file": "xaeroworldmap-fabric-1.21.3-1.40.6.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/Q38QtGku/xaeroworldmap-fabric-1.21.3-1.40.6.jar",
+        "sha512": "a726e65be59ef6ffdb34f8162edd440a7332cd3d6afa7914388a98a905e46e7609dd2bf08e9fb4bbd98b179a9d033322cea7dcf49bb7c89f6ae401e16d6d1080"
+      }
+    }
+  },
+  "1.21.4": {
+    "java": 21,
+    "api": "0.119.4+1.21.4",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.119.4+1.21.4.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/p96k10UR/fabric-api-0.119.4%2B1.21.4.jar",
+        "sha512": "16b679f6a42549ca3b6bc147de710b2c8ba2d5e4661ed88df22782c05a4a5f6c1163d7b13867687ed91acde0fdfe5a5037d05662431c946865b58396284e7ee7"
+      },
+      "xaerominimap": {
+        "file": "xaerominimap-fabric-1.21.4-26.5.0.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/XsKw9RY8/xaerominimap-fabric-1.21.4-26.5.0.jar",
+        "sha512": "32cb9db0ef4aac6f633a5560dcc0a5ae6d0f4c17e3db3ed9cc485658c16499226e23ef99f02ffd003e18d40c7aaa080803eb476d77ba66e6f6cc82a46f999dfa"
+      },
+      "xaeroworldmap": {
+        "file": "xaeroworldmap-fabric-1.21.4-1.46.0.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/IoGJS3fE/xaeroworldmap-fabric-1.21.4-1.46.0.jar",
+        "sha512": "e5ac31fa366d48d02ace2489487f117dab68f59bb24bd153337a1a40e927f0f6db57cd970ac7b8776994f83239ddfa8483583a7e69dbf4e4eadab2f262716490"
+      }
+    }
+  },
+  "1.21.5": {
+    "java": 21,
+    "api": "0.128.2+1.21.5",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.128.2+1.21.5.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/kKEGlsne/fabric-api-0.128.2%2B1.21.5.jar",
+        "sha512": "0e42b72d1a63a45c1b64cdabafd15f4d236bbda5521964d687afa1f833d4022f96c7ffab5dd4471aba0190be588f092d156bf14a50b794895fb3286ec899bcf7"
+      },
+      "xaerominimap": {
+        "file": "xaerominimap-fabric-1.21.5-26.5.0.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/UiyvcqIl/xaerominimap-fabric-1.21.5-26.5.0.jar",
+        "sha512": "a9c138ef5ef081d7e961624af4ad1b91e29c9c1a8932bd27c2c77e6c7c1acb0f23834ec34cef47a17c2fd69c1394f188b456063b6cc6d8b7713f517d6b96b097"
+      },
+      "xaeroworldmap": {
+        "file": "xaeroworldmap-fabric-1.21.5-1.46.0.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/kJhXAZVZ/xaeroworldmap-fabric-1.21.5-1.46.0.jar",
+        "sha512": "4931c44c444087c47dbdf9572889acf72368eaea3a2722acf3b2e8e6f3be29d0acfd952609cd07b87198f53f5537fd535b5a887d219c4d47a65f87ee38039da2"
+      }
+    }
+  },
+  "1.21.6": {
+    "java": 21,
+    "api": "0.128.2+1.21.6",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.128.2+1.21.6.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/F5TVHWcE/fabric-api-0.128.2%2B1.21.6.jar",
+        "sha512": "b6d0ec0aec40069cb1fa2159c126d027d7f95e3f6260a3e88ebe9c47f3cb716d1170af8e2e4ff3d4108ce5eeaea70002a889547578374d4d6dfa45755e99431e"
+      },
+      "xaerominimap": {
+        "file": "Xaeros_Minimap_25.2.7_Fabric_1.21.6.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/8llFAxyr/Xaeros_Minimap_25.2.7_Fabric_1.21.6.jar",
+        "sha512": "b15d43857f1181633fed84d329b9a580e56b340f95584e36f73b821565d5cd4ddc2a9987522dc5bf3f9f14df4ec0ec40863dfca16888ec7731b9f5873612b51e"
+      },
+      "xaeroworldmap": {
+        "file": "XaerosWorldMap_1.39.10_Fabric_1.21.6.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/g8WcXZg9/XaerosWorldMap_1.39.10_Fabric_1.21.6.jar",
+        "sha512": "ffda46008d34e741ea3b93131302d5bc0b06e4ac880606709a8284a6836d51206ff85fee476079f577ae7864c0c157b17c6171ae4480510503018a51cb6681c6"
+      }
+    }
+  },
+  "1.21.7": {
+    "java": 21,
+    "api": "0.129.0+1.21.7",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.129.0+1.21.7.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/JntuF9Ul/fabric-api-0.129.0%2B1.21.7.jar",
+        "sha512": "43bf6af145a6b450503a6d7e7ec9a34912bd1494969b5d8861067f0f846cf710805415fb0fbc93c9ae9f5164d45c7649342f84b4f34552b2abdd892fd3b9838e"
+      },
+      "xaerominimap": {
+        "file": "Xaeros_Minimap_25.2.10_Fabric_1.21.7.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/2hcDlo6F/Xaeros_Minimap_25.2.10_Fabric_1.21.7.jar",
+        "sha512": "5d0b96f8e31ce17f413f366ad408aa1eb1aaf306a06f428d58b4f48cfe4bd394194f4788ffe1f73158ef20e49b45e5566e188ed05de3e04709ee7c2fb8025158"
+      },
+      "xaeroworldmap": {
+        "file": "XaerosWorldMap_1.39.12_Fabric_1.21.7.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/3Lv1hpHj/XaerosWorldMap_1.39.12_Fabric_1.21.7.jar",
+        "sha512": "b5fb8bea8165783214bbfd29c5527140c06bd2b98cf0b24672f443ad8229747ac29db34c4b86d1836f9876174055e0eda10cc155e0e10d9f0641b770f16c69fa"
+      }
+    }
+  },
+  "1.21.8": {
+    "java": 21,
+    "api": "0.136.1+1.21.8",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.136.1+1.21.8.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/g58ofrov/fabric-api-0.136.1%2B1.21.8.jar",
+        "sha512": "eb1a6b5fc9912c68409493f10f43c3b61adda1d789ede9c83b16d0a95a2eb96bd630472866e163960479eb1b4d1196d09ade5aadc9da62624e800640c706c4a9"
+      },
+      "xaerominimap": {
+        "file": "xaerominimap-fabric-1.21.8-26.6.0.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/bMTuhfpO/xaerominimap-fabric-1.21.8-26.6.0.jar",
+        "sha512": "9f9931d67f66c71b72868eafff250ec8d9769f7e446528394cb001324945f2c7406bac0f481ccf0923dc5319f800e9c37e77e00cd22e6697691be039cfde3cd2"
+      },
+      "xaeroworldmap": {
+        "file": "xaeroworldmap-fabric-1.21.8-1.47.0.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/WTWCNOyA/xaeroworldmap-fabric-1.21.8-1.47.0.jar",
+        "sha512": "f63dca3bb059a3346856fa04208b2102aa14f6548bb85bc7e0a2322b3460bbc162408acaf550b4341ae26874a116fcf333062330e71b3057976cfa7ad0f4ed96"
+      }
+    }
+  },
+  "1.21.9": {
+    "java": 21,
+    "api": "0.134.1+1.21.9",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.134.1+1.21.9.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/vczmWJBj/fabric-api-0.134.1%2B1.21.9.jar",
+        "sha512": "e9e23dfc1bbe27891be06bfb07f1ff0121a0e5e46bbf73910999b119d7eb15ee15be7f5feb926873c38e7a505a7a2cd6f343db672ec5d0e371b26ffe3591dd84"
+      },
+      "xaerominimap": {
+        "file": "Xaeros_Minimap_25.2.15_Fabric_1.21.9.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/hztxb2W2/Xaeros_Minimap_25.2.15_Fabric_1.21.9.jar",
+        "sha512": "12a4a3e5756c9d9d5dc1094e495a80464b4602e0b55281d69ac4a083a533ca4dcf2fb6b6d113dcd2e705c7bf40fc9ef0f813116210974e39269fd1c7841d06d0"
+      },
+      "xaeroworldmap": {
+        "file": "XaerosWorldMap_1.39.17_Fabric_1.21.9.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/81Qc21E2/XaerosWorldMap_1.39.17_Fabric_1.21.9.jar",
+        "sha512": "e60d7d616af0423bbce9b875aca1a68780a37bb737f3879fb4a926c75b2488a9ebed389a4c1cf2045487f09f8f5db35b462b080c8a2e51af9a9d2fcda048d0d2"
+      }
+    }
+  },
+  "1.21.10": {
+    "java": 21,
+    "api": "0.138.4+1.21.10",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.138.4+1.21.10.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/tV4Gc0Zo/fabric-api-0.138.4%2B1.21.10.jar",
+        "sha512": "5e64c53391dfd1c059777d671c52be17a4e27a29d9bd7340ea9e3f55ce7a770b38db0a15e0966e981ee8c1b9372fb89543a278521624689268acebb85bd5c6e9"
+      },
+      "xaerominimap": {
+        "file": "xaerominimap-fabric-1.21.10-26.6.0.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/MpX4WqjF/xaerominimap-fabric-1.21.10-26.6.0.jar",
+        "sha512": "a9f1a63ac950ac24d3a44107f810fbcfdae24fce9b50a1a6277eb36edf0f8a8013d6f9a521da8a28a4b9593cbc7ff15a996b54b22ca7e892211a383567bf9140"
+      },
+      "xaeroworldmap": {
+        "file": "xaeroworldmap-fabric-1.21.10-1.47.0.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/rWIkQfu0/xaeroworldmap-fabric-1.21.10-1.47.0.jar",
+        "sha512": "015eec167a55af445d8d1e18b004166a5b4768a578c7bd1c11bc444f24cac5fb3e3c0c346c62ec9df10dabe636fb49aff443be477d33d49b2b329fef9539cc87"
+      }
+    }
+  },
+  "1.21.11": {
+    "java": 21,
+    "api": "0.141.7+1.21.11",
+    "dependencies": {
+      "fabric-api": {
+        "file": "fabric-api-0.141.7+1.21.11.jar",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/aBAd8A8F/fabric-api-0.141.7%2B1.21.11.jar",
+        "sha512": "23758d496268e905b228311dd61fe1c5409323f5ae703d618bce47f50553d1bd882aec218a831079ebf98702646a5f1e12a2c50746a6a1e04c0ddccd8f267487"
+      },
+      "xaerominimap": {
+        "file": "xaerominimap-fabric-1.21.11-26.6.2.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/g0LRDWwe/xaerominimap-fabric-1.21.11-26.6.2.jar",
+        "sha512": "dd6cb67230b0790f22c4eb7c4bd383a3fe7047e5d0cb0c3acf53b263eaef25c6410ede7b6b5789f2a77d7b6cd294f08d7301f3ceea48d85d2328594de02438fd"
+      },
+      "xaeroworldmap": {
+        "file": "xaeroworldmap-fabric-1.21.11-1.47.2.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/ksfmc45B/xaeroworldmap-fabric-1.21.11-1.47.2.jar",
+        "sha512": "85fba137b461bd6b68dee71468072082d081d8f8ed2ff2edd13bd57dc3d19bbce5ed77856b360a40384e4a6607fbad48c7c232e179a2504491c215817078aad1"
+      }
+    }
+  },
+  "26.1": {
+    "java": 25,
+    "api": "0.145.1+26.1",
+    "dependencies": {
+      "xaerominimap": {
+        "file": "xaerominimap-fabric-26.1.2-26.6.2.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/DVSdniw4/xaerominimap-fabric-26.1.2-26.6.2.jar",
+        "sha512": "9a3417e2949d8e0267d805ede2b0b7989c35db4345eea312de3ee1f3aa9b9b1128ee7ce1ebf1d73f5398a4ebae899f39daff0c74eba8b4cba23ac45b98faf1a1"
+      },
+      "xaeroworldmap": {
+        "file": "xaeroworldmap-fabric-26.1.2-1.47.2.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/ZpUBkoFm/xaeroworldmap-fabric-26.1.2-1.47.2.jar",
+        "sha512": "500c9b3b94d94b13115bed70f14d8e793c2dddfc8988f026599deec80bcf9ebbc1a8e0c5aad874b1fd6da7fc3210fd85163dd1aa4e7c20cf54ae83747288ddd4"
+      }
+    }
+  },
+  "26.1.1": {
+    "java": 25,
+    "api": "0.145.4+26.1.1",
+    "dependencies": {
+      "xaerominimap": {
+        "file": "xaerominimap-fabric-26.1.2-26.6.2.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/DVSdniw4/xaerominimap-fabric-26.1.2-26.6.2.jar",
+        "sha512": "9a3417e2949d8e0267d805ede2b0b7989c35db4345eea312de3ee1f3aa9b9b1128ee7ce1ebf1d73f5398a4ebae899f39daff0c74eba8b4cba23ac45b98faf1a1"
+      },
+      "xaeroworldmap": {
+        "file": "xaeroworldmap-fabric-26.1.2-1.47.2.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/ZpUBkoFm/xaeroworldmap-fabric-26.1.2-1.47.2.jar",
+        "sha512": "500c9b3b94d94b13115bed70f14d8e793c2dddfc8988f026599deec80bcf9ebbc1a8e0c5aad874b1fd6da7fc3210fd85163dd1aa4e7c20cf54ae83747288ddd4"
+      }
+    }
+  },
+  "26.1.2": {
+    "java": 25,
+    "api": "0.155.2+26.1.2",
+    "dependencies": {
+      "xaerominimap": {
+        "file": "xaerominimap-fabric-26.1.2-26.6.2.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/DVSdniw4/xaerominimap-fabric-26.1.2-26.6.2.jar",
+        "sha512": "9a3417e2949d8e0267d805ede2b0b7989c35db4345eea312de3ee1f3aa9b9b1128ee7ce1ebf1d73f5398a4ebae899f39daff0c74eba8b4cba23ac45b98faf1a1"
+      },
+      "xaeroworldmap": {
+        "file": "xaeroworldmap-fabric-26.1.2-1.47.2.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/ZpUBkoFm/xaeroworldmap-fabric-26.1.2-1.47.2.jar",
+        "sha512": "500c9b3b94d94b13115bed70f14d8e793c2dddfc8988f026599deec80bcf9ebbc1a8e0c5aad874b1fd6da7fc3210fd85163dd1aa4e7c20cf54ae83747288ddd4"
+      }
+    }
+  },
+  "26.2": {
+    "java": 25,
+    "api": "0.161.0+26.2",
+    "dependencies": {
+      "xaerominimap": {
+        "file": "xaerominimap-fabric-26.2-26.6.3.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/Tumn1en6/xaerominimap-fabric-26.2-26.6.3.jar",
+        "sha512": "43221e060af85b8ff39ac56a9f0426c97c90457370beee1a8b795e7edb6a7712391dd277e2f1c5324d16954309c1618b4922565164ee6327381b7dcc7ef8010d"
+      },
+      "xaeroworldmap": {
+        "file": "xaeroworldmap-fabric-26.2-1.47.3.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/o0qOn8Bp/xaeroworldmap-fabric-26.2-1.47.3.jar",
+        "sha512": "95f2559ef7ae94af0d2cf3a1f5e4e01024d53f13b993b1e7d24ca4867e55f7d874edd69229c01c3bbd6d4a83deb89f477e6fc752457c5bb825c35262f8dc39a8"
+      }
+    }
+  },
+  "26.3": {
+    "java": 25,
+    "api": "0.166.2+26.3",
+    "dependencies": {
+      "xaerominimap": {
+        "file": "xaerominimap-fabric-26.3-26.6.3.jar",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/nlWMQvIZ/xaerominimap-fabric-26.3-26.6.3.jar",
+        "sha512": "e1d2c59576032afb0dbff284d5af99d2641964430f8540e7f49dfb393cad18769546e38d6a7d5e3387cd54e81a6a4b405a0837affceb06cb9e883481f6899710"
+      },
+      "xaeroworldmap": {
+        "file": "xaeroworldmap-fabric-26.3-1.47.3.jar",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/WcnIWnOg/xaeroworldmap-fabric-26.3-1.47.3.jar",
+        "sha512": "2ee42557b724817008e82161cc91ea103e7900301b7065ecd39d01e9c68f5726d0c7a58d7feec1170e39e4d3e0c617170c5c8232bb0c49d7c0bfae771d6a4815"
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+import java.nio.file.Files
+import java.nio.file.StandardCopyOption
+import java.security.MessageDigest
+import java.util.zip.ZipFile
+
+// Fetch the exact compile-time jars, including historical builds available only on Modrinth.
+// Neither these jars nor the nested dependencies are bundled in the output.
+def recipe = new groovy.json.JsonSlurper().parse(file('versions.json'))[mc]
+def cache = file(".local/versionmods/$mc")
+cache.mkdirs()
+def api = []
+def xaero = []
+def digest = { byte[] data -> MessageDigest.getInstance("SHA-512").digest(data).encodeHex().toString() }
+def write = { File dest, byte[] bytes ->
+    def tmp = Files.createTempFile(cache.toPath(), 'atlas-', '.part')
+    try {
+        Files.write(tmp,bytes)
+        Files.move(tmp,dest.toPath(),StandardCopyOption.REPLACE_EXISTING)
+    } finally {
+        Files.deleteIfExists(tmp)
+    }
+}
+recipe.dependencies.each { id, dep ->
+    def url = new URI(dep.url)
+    if (url.scheme != 'https' || url.host != 'cdn.modrinth.com' ||
+        !(dep.file ==~ /[a-zA-Z0-9.+_-]+\.jar/)) throw new GradleException("Invalid dependency: $id")
+    File jar = new File(cache,dep.file)
+    if (!jar.isFile() || digest(jar.bytes) != dep.sha512) {
+        if (gradle.startParameter.offline) throw new GradleException("Missing verified ${dep.file}. Run Gradle once online.")
+        logger.lifecycle("Downloading ${dep.file}")
+        def connection = url.toURL().openConnection()
+        connection.connectTimeout = 20000
+        connection.readTimeout = 60000
+        connection.setRequestProperty('User-Agent','A-tang-awa/XaeroAtlasSync build (github.com/A-tang-awa/XaeroAtlasSync)')
+        byte[] bytes = connection.inputStream.withCloseable { it.bytes }
+        if (digest(bytes) != dep.sha512) throw new GradleException("SHA-512 mismatch for ${dep.file}")
+        write(jar,bytes)
+    }
+    def filesForMod = id == 'fabric-api' ? api : xaero
+    filesForMod.add(jar)
+    new ZipFile(jar).withCloseable { zip ->
+        zip.entries().each { e ->
+            def name = e.name.tokenize('/').last()
+            if (!(name ==~ /(?:xaerolib|fabric-(?:networking-api|screen-api|lifecycle-events|api-base|command-api|rendering-v1))[a-zA-Z0-9.+_-]*\.jar/)) return
+            File nested = new File(cache,name)
+            byte[] expected = zip.getInputStream(e).withCloseable { it.bytes }
+            if (!nested.isFile() || !Arrays.equals(expected,nested.bytes)) write(nested,expected)
+            if (!filesForMod.contains(nested)) filesForMod.add(nested)
+        }
+    }
+}
+ext.lockedXaero = files(xaero)
+ext.lockedFabric = files(api)

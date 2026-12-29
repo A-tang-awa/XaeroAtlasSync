@@ -1,0 +1,49 @@
+// Keep the shared Java sources readable in 26.3 names. Only translate calls whose API changed.
+def parts = mc.tokenize('.').collect { it.toInteger() }
+int v = parts[0]*10000 + parts[1]*100 + (parts.size()>2 ? parts[2] : 0)
+def compat = tasks.register('compatSources', Sync) {
+    inputs.property('target',mc)
+    from 'src/fabric/java'
+    from (v < 12005 ? 'src/legacy/java' : 'src/payload/java')
+    into layout.buildDirectory.dir('compat')
+    filteringCharset = 'UTF-8'
+    filter { String line ->
+        if (v < 260200) line = line.replace('.gui.setScreen(','.setScreen(')
+        if (v < 12111) line = line.replace('client.renderer.rendertype.RenderType','client.renderer.RenderType')
+        if (v < 12106) line = line.replace('WorldMap.worldMapClientOnly.getMapScreenPoseStack()', 'graphics.pose()')
+        if (v < 260100) {
+            line = line.replace('beforeExtract(', 'beforeRender(').replace('afterExtract(', 'afterRender(')
+            line = line.replace('GuiGraphicsExtractor','GuiGraphics').replace('extractRenderState(', 'render(')
+                       .replace('g.text(', 'g.drawString(')
+                       .replace('serverboundPlay()', 'playC2S()').replace('clientboundPlay()', 'playS2C()')
+                       .replace('texture.getTextureView()', 'texture.getTexture()')
+        }
+        if (v < 12111) line = line.replace('Identifier','ResourceLocation').replace('.identifier()', '.location()')
+        if (v < 12109) line = line.replace('player.nameAndId()', 'player.getGameProfile()')
+        if (v == 12003) line = line.replace('renderer.begin(texture.getTexture()),x-cx',
+                'renderer.begin(com.mojang.blaze3d.vertex.VertexFormat.Mode.QUADS, com.mojang.blaze3d.vertex.DefaultVertexFormat.POSITION_TEX, texture.getId()),x-cx')
+        if (v <= 12005) line = line.replace('ctx.server()', 'ctx.player().serverLevel().getServer()')
+        if (v < 12105) {
+            line = line.replace('texture.getTexture()', 'texture.getId()')
+                       .replace('new DynamicTexture(() -> "Atlas terrain",image)', 'new DynamicTexture(image)')
+                       .replace('chunk.getStringOr("Status", "")','chunk.getString("Status")')
+                       .replace('chunk.getIntOr("xPos", Integer.MIN_VALUE)','chunk.getInt("xPos")')
+                       .replace('chunk.getIntOr("zPos", Integer.MIN_VALUE)','chunk.getInt("zPos")')
+                       .replace('getListOrEmpty("sections")','getList("sections",10)')
+                       .replace('states.getListOrEmpty("palette")','states.getList("palette",10)')
+                       .replace('biomes.getListOrEmpty("palette")','biomes.getList("palette",8)')
+                       .replace('getCompoundOrEmpty(', 'getCompound(')
+                       .replace('blocks.getStringOr(j, "")','""')
+                       .replace('state.getStringOr("id", state.getStringOr("Name", state.getStringOr("", "")))','state.getString("Name")')
+                       .replace('getByteOr("Y", (byte)0)', 'getByte("Y")')
+                       .replace('getStringOr(j, "")','getString(j)')
+                       .replace('.orElse(NONE)','')
+        }
+        if (v >= 12102 && v < 12105) line = line.replace('image.setPixelABGR(x,z,pixel)', 'image.setPixel(x,z,((pixel & 255) << 16) | (pixel & 65280) | (pixel >>> 16))')
+        if (v < 12102) line = line.replace('image.setPixelABGR(', 'image.setPixelRGBA(')
+        if (v < 12100) line = line.replace('ResourceLocation.fromNamespaceAndPath(', 'new ResourceLocation(')
+        if (v < 12002) line = line.replace('NbtAccounter.create(', 'new NbtAccounter(')
+        return line
+    }
+}
+sourceSets.main.java.srcDir(compat)

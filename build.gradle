@@ -1,0 +1,68 @@
+buildscript {
+    repositories {
+        maven { url = 'https://maven.fabricmc.net/' }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+    dependencies { classpath 'net.fabricmc:fabric-loom:1.17.20' }
+}
+
+def modern = mc.startsWith('26.')
+apply plugin: modern ? 'net.fabricmc.fabric-loom' : 'fabric-loom'
+
+def matrix = new groovy.json.JsonSlurper().parse(file('versions.json'))
+def entry = matrix[mc]
+if (!entry) throw new GradleException("Unknown -Pmc=$mc")
+def javaLevel = entry.java as int
+apply from: 'gradle/upstream.gradle'
+group = 'dev.atang.atlas'
+version = modVersion + '+mc' + mc
+layout.buildDirectory = file("build/$mc")
+base.archivesName = 'XaeroAtlasSync'
+dependencies {
+    minecraft "com.mojang:minecraft:$mc"
+    if (!modern) mappings loom.officialMojangMappings()
+    def impl = modern ? 'implementation' : 'modImplementation'
+    add(impl, 'net.fabricmc:fabric-loader:0.20.0')
+    if (modern) {
+        add(impl, "net.fabricmc.fabric-api:fabric-api:${entry.api}")
+    } else {
+        add(impl, lockedFabric)
+    }
+    add(modern ? 'compileOnly' : 'modCompileOnly', lockedXaero)
+}
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(25)
+    withSourcesJar()
+}
+tasks.withType(JavaCompile).configureEach {
+    options.release = javaLevel
+    options.encoding = 'UTF-8'
+}
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+processResources {
+    def props = [version: version, minecraft: mc, java: javaLevel]
+    inputs.properties(props)
+    filesMatching('fabric.mod.json') { expand(props) }
+}
+
+apply from: 'gradle/compat.gradle'
+
+def checkDir = layout.buildDirectory.dir('check-classes')
+tasks.register('compileChecks',JavaCompile) {
+    dependsOn 'classes'
+    source = fileTree('src/check/java') { include '**/*.java' }
+    classpath = sourceSets.main.output + sourceSets.main.compileClasspath
+    destinationDirectory = checkDir
+}
+tasks.register('verifyAtlas',JavaExec) {
+    group = 'verification'
+    dependsOn 'compileChecks'
+    classpath = files(checkDir) + sourceSets.main.runtimeClasspath
+    mainClass = 'dev.atang.atlas.server.Checks'
+    maxHeapSize = '320m'
+}
+check.dependsOn verifyAtlas
